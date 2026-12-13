@@ -1,8 +1,8 @@
 # Papercraft extras for Omarchy
 
-12 theme-aware icons that extend [Omarchy](https://omarchy.org/)'s built-in Papercraft set. Omarchy fills in the SVG colors when you switch themes. Apps not covered here keep their usual Papercraft icons.
+13 theme-aware icons that extend [Omarchy](https://omarchy.org/)'s built-in Papercraft set. Omarchy fills in the SVG colors when you switch themes. Apps not covered here keep their usual Papercraft icons.
 
-![Android Studio, Bambu Studio, Beeper, GenOffice, BlueFerry, Gmail, Rusty Teams, Vesktop, YouTube Music, Calibre, Calibre Viewer and Calibre Editor in the Narnia theme](docs/preview.png)
+![Android Studio, Bambu Studio, Beeper, GenOffice, BlueFerry, GitHub, Gmail, Rusty Teams, Vesktop, YouTube Music, Calibre, Calibre Viewer and Calibre Editor in the Narnia theme](docs/preview.png)
 
 ## Install
 
@@ -30,9 +30,10 @@ The template name before `.svg.tpl` must match the launcher's `Icon=` value, inc
 | Calibre E-book Editor | `calibre-ebook-edit` |
 | Calibre E-book Viewer and LRF Viewer | `calibre-viewer` |
 | GenOffice | `genoffice` |
+| GitHub | `github` |
 | Gmail | `gmail` |
 | Rusty Teams | `rusty-teams` |
 | Vesktop (Vencord) | `vesktop` |
 | YouTube Music | `youtube-music` |
 
-Older web app launchers may point directly to a PNG. In the corresponding `.desktop` file under `~/.local/share/applications/`, change just the icon line to `Icon=gmail` or `Icon=youtube-music`. If the dock still shows the old image, run `omarchy restart shell`.
+Older web app launchers may point directly to a PNG. In the corresponding `.desktop` file under `~/.local/share/applications/`, change just the icon line to `Icon=github`, `Icon=gmail` or `Icon=youtube-music`. If the dock still shows the old image, run `omarchy restart shell`.
