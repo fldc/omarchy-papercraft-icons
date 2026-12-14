@@ -1,8 +1,8 @@
 # Papercraft extras for Omarchy
 
-43 theme-aware icons that extend [Omarchy](https://omarchy.org/)'s built-in Papercraft set. Omarchy fills in the SVG colors when you switch themes. Apps not covered here keep their usual Papercraft icons.
+88 theme-aware icons that extend [Omarchy](https://omarchy.org/)'s built-in Papercraft set. Omarchy fills in the SVG colors when you switch themes. Apps not covered here keep their usual Papercraft icons.
 
-![Android Studio, Apple Music, Bambu Studio, Beeper, GenOffice, BlueFerry, GitHub, Gmail, Rusty Teams, SVT Play, Vesktop, YouTube Music, Calibre, Calibre Viewer, Calibre Editor, Apple Podcasts, Blender, Audacity, Advanced Network Configuration, Btrfs Assistant, Chatterino, Betterbird, Dokumentbildläsare, Droidcam Remote, Epic Games Launcher, Facebook, Faugus, Thunar, Gemini, FreeCAD, GParted, Herdr, Home Assistant, HP Device Manager, HP Scan, Instagram, iDescriptor, Kontakter, Learnpoint, Lumon Macrodata Refiner, Messenger, Teams for Linux and Mutt in the Narnia theme](docs/preview.png)
+![Android Studio, Apple Music, Bambu Studio, Beeper, GenOffice, BlueFerry, GitHub, Gmail, Rusty Teams, SVT Play, Vesktop, YouTube Music, Calibre, Calibre Viewer, Calibre Editor, Apple Podcasts, Blender, Audacity, Advanced Network Configuration, Btrfs Assistant, Chatterino, Betterbird, Dokumentbildläsare, Droidcam Remote, Epic Games Launcher, Facebook, Faugus, Thunar, Gemini, FreeCAD, GParted, Herdr, Home Assistant, HP Device Manager, HP Scan, Instagram, iDescriptor, Kontakter, Learnpoint, Lumon Macrodata Refiner, Messenger, Teams for Linux, Mutt, Omarchy iCloud Photos, OpenDeck, OpenJDK Java 17 Console and Shell, OpenJDK Java 25 Console and Shell, pacseek, Plex, Prism Launcher, Protontricks, Proxyman, pwvucontrol, Qt Assistant, Qt D-Bus Viewer, Qt Linguist, Qt Widgets Designer, Qt6 Settings, Raspberry Pi Imager, renCal, Rider, Ryujinx, Hyprmon, Icon Browser, ikhal, iPhone Mirror, Kamera, Konton på nätet, Ljudinspelare, Logi Options+, Lösenord och nycklar, Meeting Recorder, Meld, Mirror screen to TV, Mjölby Mint, Mjölby Självservice, nudelta, Nuphy.io, Omakade, Send clipboard to TV, Snapchat, Solaar, Spotify Player, Stitch, Stop casting to TV, Strata, Telegram and TigerVNC in the Narnia theme](docs/preview.png)
 
 ## Install
 
@@ -46,9 +46,9 @@ The template name before `.svg.tpl` must match the launcher's `Icon=` value, inc
 | Blender | `blender` |
 | BlueFerry (GTK, Qt, Quickshell and Tray) | `io.weirdware.BlueFerry` |
 | Btrfs Assistant | `btrfs-assistant` |
+| Calibre | `calibre-gui` |
 | Calibre E-book Editor | `calibre-ebook-edit` |
 | Calibre E-book Viewer and LRF Viewer | `calibre-viewer` |
-| Calibre | `calibre-gui` |
 | Chatterino | `com.chatterino.chatterino` |
 | Dokumentbildläsare (GNOME Document Scanner) | `org.gnome.SimpleScan` |
 | Droidcam Remote | `droidcam-remote` |
@@ -65,22 +65,75 @@ The template name before `.svg.tpl` must match the launcher's `Icon=` value, inc
 | Home Assistant | `home-assistant` |
 | HP Device Manager | `hp-device-manager` |
 | HP Scan | `hp-scan` |
+| Hyprmon | `hyprmon` |
+| Icon Browser | `yad-icon-browser` |
 | iDescriptor | `io.github.idescriptor.iDescriptor` |
+| ikhal | `ikhal` |
 | Instagram | `instagram` |
+| iPhone Mirror | `iphone-mirror` |
+| Kamera (GNOME Snapshot) | `org.gnome.Snapshot` |
 | Kontakter (Omarchy Contacts) | `omarchy-contacts` |
+| Konton på nätet (Online Accounts) | `gnome-online-accounts-gtk` |
 | Learnpoint | `learnpoint` |
+| Ljudinspelare (GNOME Sound Recorder) | `org.gnome.SoundRecorder` |
+| Logi Options+ | `98E0_logioptionsplus.0` |
 | Lumon Macrodata Refiner | `lumon-macrodata-refiner` |
+| Lösenord och nycklar (Seahorse) | `org.gnome.seahorse.Application` |
+| Meeting Recorder | `omarchy-meeting-recorder` |
+| Meld | `org.gnome.Meld` |
 | Messenger | `messenger` |
+| Mirror screen to TV | `omarchy-link-mirror` |
+| Mjölby Mint | `mjolby-mint` |
+| Mjölby Självservice | `mjolby-sjalvservice` |
 | Mutt | `mutt` |
+| nudelta | `nudelta` |
+| Nuphy.io | `nuphy-io` |
+| Omakade | `io.github.tsouth89.Omakade` |
+| Omarchy iCloud Photos | `omarchy-icloud-photos` |
+| OpenDeck | `opendeck` |
+| OpenJDK Java 17 Console and Shell | `java17-openjdk` |
+| OpenJDK Java 25 Console and Shell | `java25-openjdk` |
+| pacseek | `pacseek` |
+| Plex | `plex` |
+| Prism Launcher | `org.prismlauncher.PrismLauncher` |
+| Protontricks | `protontricks` |
+| Proxyman | `proxyman` |
+| pwvucontrol | `com.saivert.pwvucontrol` |
+| Qt Assistant | `assistant` |
+| Qt D-Bus Viewer | `qdbusviewer` |
+| Qt Linguist | `linguist` |
+| Qt Widgets Designer | `designer` |
+| Qt6 Settings | `qt6ct` |
+| Raspberry Pi Imager | `rpi-imager` |
+| renCal | `rencal` |
+| Rider | `rider` |
 | Rusty Teams | `rusty-teams` |
+| Ryujinx | `app.ryujinx.Ryujinx` |
+| Send clipboard to TV | `omarchy-link-share-clipboard` |
+| Snapchat | `chrome-gfgbgjphjkdhefmnmbhogcpckgpapbag-Default` |
+| Solaar | `solaar` |
+| Spotify Player | `spotify-player` |
+| Stitch | `stitch` |
+| Stop casting to TV | `omarchy-link-stop-cast` |
+| Strata | `io.github.lgse.Strata` |
 | SVT Play | `svt-play` |
 | Teams for Linux | `teams-for-linux` |
+| Telegram | `telegram` |
 | Thunar | `org.xfce.thunar` |
+| TigerVNC | `tigervnc` |
 | Vesktop (Vencord) | `vesktop` |
 | YouTube Music | `youtube-music` |
 
-Older web app launchers may point directly to a PNG. In the corresponding `.desktop` file under `~/.local/share/applications/`, change just the icon line to `Icon=apple-music`, `Icon=apple-podcasts`, `Icon=droidcam-remote`, `Icon=facebook`, `Icon=gemini`, `Icon=github`, `Icon=gmail`, `Icon=home-assistant`, `Icon=instagram`, `Icon=learnpoint`, `Icon=lumon-macrodata-refiner`, `Icon=messenger`, `Icon=svt-play` or `Icon=youtube-music`. If the dock still shows the old image, run `omarchy restart shell`.
+Older web app launchers may point directly to a PNG. In the corresponding `.desktop` file under `~/.local/share/applications/`, change just the icon line to `Icon=apple-music`, `Icon=apple-podcasts`, `Icon=droidcam-remote`, `Icon=facebook`, `Icon=gemini`, `Icon=github`, `Icon=gmail`, `Icon=home-assistant`, `Icon=instagram`, `Icon=learnpoint`, `Icon=lumon-macrodata-refiner`, `Icon=messenger`, `Icon=mjolby-mint`, `Icon=mjolby-sjalvservice`, `Icon=nuphy-io`, `Icon=plex`, `Icon=spotify-player`, `Icon=stitch`, `Icon=svt-play`, `Icon=telegram` or `Icon=youtube-music`. If the dock still shows the old image, run `omarchy restart shell`.
 
 HP Device Manager and HP Scan ship with absolute icon paths. To use the themed icons, copy `hplip.desktop` and `hp-uiscan.desktop` from `/usr/share/applications/` into `~/.local/share/applications/` if you lack user copies. Set their `Icon=` values to `hp-device-manager` and `hp-scan`, respectively.
 
 For the Mutt launcher, set the icon line in `Mutt.desktop` to `Icon=mutt`.
+
+Omarchy iCloud Photos uses the icon key `omarchy-icloud-photos`. For Proxyman, Protontricks, and Qt6 Settings, copy `proxyman.desktop`, `protontricks.desktop`, and `qt6ct.desktop` from `/usr/share/applications/` into `~/.local/share/applications/` if you lack user copies. Set their `Icon=` values to `proxyman`, `protontricks`, and `qt6ct`, respectively.
+
+Set `Icon=iphone-mirror` in the iPhone Mirror launcher. For Icon Browser, ikhal, and Meeting Recorder, copy `yad-icon-browser.desktop`, `khal.desktop`, and `omarchy-meeting-recorder.desktop` from `/usr/share/applications/` into `~/.local/share/applications/` if you lack user copies. Set their `Icon=` values to `yad-icon-browser`, `ikhal`, and `omarchy-meeting-recorder`, respectively.
+
+Set `Icon=omarchy-link-mirror` in the Mirror screen to TV launcher (`omarchy-link-mirror.desktop`).
+
+Set `Icon=omarchy-link-share-clipboard` in the Send clipboard to TV launcher and `Icon=omarchy-link-stop-cast` in the Stop casting to TV launcher.
