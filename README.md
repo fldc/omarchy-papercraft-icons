@@ -16,6 +16,19 @@ Omarchy derives the set name `papercraft` from the repository name and applies i
 
 If you already maintain your own `~/.config/omarchy/icons/papercraft/` directory, clone this repository elsewhere instead. Copy only the `.svg.tpl` files you want into that directory, then run `omarchy icons set Papercraft`.
 
+## Optional icon creation skill
+
+The [omarchy-make-icon skill](skills/omarchy-make-icon/SKILL.md) helps an agent draw new Papercraft icons, match launchers, verify the dock, and refresh the preview. Its renderer requires Omarchy, Python 3 and PySide6.
+
+To install it from the repository root on a new machine:
+
+```sh
+mkdir -p ~/.agents/skills
+cp -R skills/omarchy-make-icon ~/.agents/skills/
+```
+
+In Pi, run `/reload`, then try `/skill:omarchy-make-icon add an icon for my app`. To preview an existing icon without changing your desktop, run `python skills/omarchy-make-icon/scripts/render.py --dir . github` from the repository root.
+
 ## Matching launchers
 
 The template name before `.svg.tpl` must match the launcher's `Icon=` value, including capitalization.
