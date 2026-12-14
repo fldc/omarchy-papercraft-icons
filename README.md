@@ -163,3 +163,11 @@ Set `Icon=omarchy-link-mirror` in the Mirror screen to TV launcher (`omarchy-lin
 Set `Icon=omarchy-link-share-clipboard` in the Send clipboard to TV launcher and `Icon=omarchy-link-stop-cast` in the Stop casting to TV launcher.
 
 For VisualVM, XDvi, and YAD settings, copy `visualvm.desktop`, `xdvi.desktop`, and `yad-settings.desktop` from `/usr/share/applications/` into `~/.local/share/applications/` if you lack user copies. Set or add the `Icon=` values `visualvm`, `xdvi`, and `yad-settings`, respectively.
+
+## License
+
+The original icon artwork, renderer, and documentation are available under the [MIT License](LICENSE).
+
+[`spotify-player.svg.tpl`](spotify-player.svg.tpl) is an unmodified copy of Omarchy’s Spotify template. Its copyright notice is included in the repository license. [Upstream template](https://github.com/omacom/omarchy/blob/6a46afbc711ef79438318a4c819269b55da2a61d/icons/papercraft/spotify-client.svg.tpl)
+
+Third-party app names, logos, and municipal insignia identify the apps and organizations they represent. Any rights in those marks remain with their respective holders.
