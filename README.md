@@ -1,8 +1,8 @@
 # Papercraft extras for Omarchy
 
-88 theme-aware icons that extend [Omarchy](https://omarchy.org/)'s built-in Papercraft set. Omarchy fills in the SVG colors when you switch themes. Apps not covered here keep their usual Papercraft icons.
+112 theme-aware icons that extend [Omarchy](https://omarchy.org/)'s built-in Papercraft set. Omarchy fills in the SVG colors when you switch themes. Apps not covered here keep their usual Papercraft icons.
 
-![Android Studio, Apple Music, Bambu Studio, Beeper, GenOffice, BlueFerry, GitHub, Gmail, Rusty Teams, SVT Play, Vesktop, YouTube Music, Calibre, Calibre Viewer, Calibre Editor, Apple Podcasts, Blender, Audacity, Advanced Network Configuration, Btrfs Assistant, Chatterino, Betterbird, Dokumentbildläsare, Droidcam Remote, Epic Games Launcher, Facebook, Faugus, Thunar, Gemini, FreeCAD, GParted, Herdr, Home Assistant, HP Device Manager, HP Scan, Instagram, iDescriptor, Kontakter, Learnpoint, Lumon Macrodata Refiner, Messenger, Teams for Linux, Mutt, Omarchy iCloud Photos, OpenDeck, OpenJDK Java 17 Console and Shell, OpenJDK Java 25 Console and Shell, pacseek, Plex, Prism Launcher, Protontricks, Proxyman, pwvucontrol, Qt Assistant, Qt D-Bus Viewer, Qt Linguist, Qt Widgets Designer, Qt6 Settings, Raspberry Pi Imager, renCal, Rider, Ryujinx, Hyprmon, Icon Browser, ikhal, iPhone Mirror, Kamera, Konton på nätet, Ljudinspelare, Logi Options+, Lösenord och nycklar, Meeting Recorder, Meld, Mirror screen to TV, Mjölby Mint, Mjölby Självservice, nudelta, Nuphy.io, Omakade, Send clipboard to TV, Snapchat, Solaar, Spotify Player, Stitch, Stop casting to TV, Strata, Telegram and TigerVNC in the Narnia theme](docs/preview.png)
+![Android Studio, Apple Music, Bambu Studio, Beeper, GenOffice, BlueFerry, GitHub, Gmail, Rusty Teams, SVT Play, Vesktop, YouTube Music, Calibre, Calibre Viewer, Calibre Editor, Apple Podcasts, Blender, Audacity, Advanced Network Configuration, Btrfs Assistant, Chatterino, Betterbird, Dokumentbildläsare, Droidcam Remote, Epic Games Launcher, Facebook, Faugus, Thunar, Gemini, FreeCAD, GParted, Herdr, Home Assistant, HP Device Manager, HP Scan, Instagram, iDescriptor, Kontakter, Learnpoint, Lumon Macrodata Refiner, Messenger, Teams for Linux, Mutt, Omarchy iCloud Photos, OpenDeck, OpenJDK Java 17 Console and Shell, OpenJDK Java 25 Console and Shell, pacseek, Plex, Prism Launcher, Protontricks, Proxyman, pwvucontrol, Qt Assistant, Qt D-Bus Viewer, Qt Linguist, Qt Widgets Designer, Qt6 Settings, Raspberry Pi Imager, renCal, Rider, Ryujinx, Hyprmon, Icon Browser, ikhal, iPhone Mirror, Kamera, Konton på nätet, Ljudinspelare, Logi Options+, Lösenord och nycklar, Meeting Recorder, Meld, Mirror screen to TV, Mjölby Mint, Mjölby Självservice, nudelta, Nuphy.io, Omakade, Send clipboard to TV, Snapchat, Solaar, Spotify Player, Stitch, Stop casting to TV, Strata, Telegram, TigerVNC, TikTok, Tinkercad, TV4Play, Twitch, Typora, Tēma, Vial, VICE (vsid), VICE (x128), VICE (x64 and x64sc), VICE (x64dtv), VICE (xcbm2 and xcbm5x0), VICE (xpet), VICE (xplus4), VICE (xscpu64), VICE (xvic), VisualVM, Winetricks, x86Sim, XDvi, Xfce Terminal, YAD settings, yazi and Zellij in the Narnia theme](docs/preview.png)
 
 ## Install
 
@@ -121,10 +121,34 @@ The template name before `.svg.tpl` must match the launcher's `Icon=` value, inc
 | Telegram | `telegram` |
 | Thunar | `org.xfce.thunar` |
 | TigerVNC | `tigervnc` |
+| TikTok | `tiktok` |
+| Tinkercad | `tinkercad` |
+| TV4Play | `tv4play` |
+| Twitch | `twitch` |
+| Typora | `typora` |
+| Tēma | `li.oever.tema` |
 | Vesktop (Vencord) | `vesktop` |
+| Vial | `Vial` |
+| VICE (vsid) | `vice-vsid` |
+| VICE (x128) | `vice-x128` |
+| VICE (x64 and x64sc) | `vice-x64` |
+| VICE (x64dtv) | `vice-x64dtv` |
+| VICE (xcbm2 and xcbm5x0) | `vice-xcbm2` |
+| VICE (xpet) | `vice-xpet` |
+| VICE (xplus4) | `vice-xplus4` |
+| VICE (xscpu64) | `vice-xscpu64` |
+| VICE (xvic) | `vice-xvic` |
+| VisualVM | `visualvm` |
+| Winetricks | `winetricks` |
+| x86Sim | `x86sim` |
+| XDvi | `xdvi` |
+| Xfce Terminal | `org.xfce.terminal` |
+| YAD settings | `yad-settings` |
+| yazi | `yazi` |
 | YouTube Music | `youtube-music` |
+| Zellij | `dev.zellij.Zellij` |
 
-Older web app launchers may point directly to a PNG. In the corresponding `.desktop` file under `~/.local/share/applications/`, change just the icon line to `Icon=apple-music`, `Icon=apple-podcasts`, `Icon=droidcam-remote`, `Icon=facebook`, `Icon=gemini`, `Icon=github`, `Icon=gmail`, `Icon=home-assistant`, `Icon=instagram`, `Icon=learnpoint`, `Icon=lumon-macrodata-refiner`, `Icon=messenger`, `Icon=mjolby-mint`, `Icon=mjolby-sjalvservice`, `Icon=nuphy-io`, `Icon=plex`, `Icon=spotify-player`, `Icon=stitch`, `Icon=svt-play`, `Icon=telegram` or `Icon=youtube-music`. If the dock still shows the old image, run `omarchy restart shell`.
+Older web app launchers may point directly to a PNG. In the corresponding `.desktop` file under `~/.local/share/applications/`, change just the icon line to `Icon=apple-music`, `Icon=apple-podcasts`, `Icon=droidcam-remote`, `Icon=facebook`, `Icon=gemini`, `Icon=github`, `Icon=gmail`, `Icon=home-assistant`, `Icon=instagram`, `Icon=learnpoint`, `Icon=lumon-macrodata-refiner`, `Icon=messenger`, `Icon=mjolby-mint`, `Icon=mjolby-sjalvservice`, `Icon=nuphy-io`, `Icon=plex`, `Icon=spotify-player`, `Icon=stitch`, `Icon=svt-play`, `Icon=telegram`, `Icon=tinkercad`, `Icon=twitch`, `Icon=yazi` or `Icon=youtube-music`. If the dock still shows the old image, run `omarchy restart shell`.
 
 HP Device Manager and HP Scan ship with absolute icon paths. To use the themed icons, copy `hplip.desktop` and `hp-uiscan.desktop` from `/usr/share/applications/` into `~/.local/share/applications/` if you lack user copies. Set their `Icon=` values to `hp-device-manager` and `hp-scan`, respectively.
 
@@ -137,3 +161,5 @@ Set `Icon=iphone-mirror` in the iPhone Mirror launcher. For Icon Browser, ikhal,
 Set `Icon=omarchy-link-mirror` in the Mirror screen to TV launcher (`omarchy-link-mirror.desktop`).
 
 Set `Icon=omarchy-link-share-clipboard` in the Send clipboard to TV launcher and `Icon=omarchy-link-stop-cast` in the Stop casting to TV launcher.
+
+For VisualVM, XDvi, and YAD settings, copy `visualvm.desktop`, `xdvi.desktop`, and `yad-settings.desktop` from `/usr/share/applications/` into `~/.local/share/applications/` if you lack user copies. Set or add the `Icon=` values `visualvm`, `xdvi`, and `yad-settings`, respectively.
